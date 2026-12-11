@@ -1,0 +1,1625 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Build and re-install notes for the sparky.house homelab.">
+      
+      
+      
+        <link rel="canonical" href="https://sparkyfen.github.io/homelab-docs-site/private/private-details/">
+      
+      
+        <link rel="prev" href="../operations/gotchas/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>Private details - sparky.house homelab (private)</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/private.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="sparky.house homelab (private)" class="md-header__button md-logo" aria-label="sparky.house homelab (private)" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            sparky.house homelab (private)
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Private details
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Follow system theme"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Follow system theme" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="teal"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../network/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Network
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../hosts/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Hosts
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../apps/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Apps
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../home-automation/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Home automation
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../monitoring/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Monitoring
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../operations/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Operations
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Private details
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="sparky.house homelab (private)" class="md-nav__button md-logo" aria-label="sparky.house homelab (private)" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    sparky.house homelab (private)
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../network/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Network
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Network
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../network/hardware/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hardware
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../network/dns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DNS
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../network/remote-access/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Remote access
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../hosts/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hosts
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Hosts
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hosts/proxy-host/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Proxy host
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hosts/media-nas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Media NAS
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hosts/storage-nas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Storage NAS
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hosts/mac-mini/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mac mini
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../apps/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apps
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Apps
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps/reverse-proxy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reverse proxy and sign-on
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../apps/media/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Media
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../home-automation/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home automation
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Home automation
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../monitoring/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Monitoring
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Monitoring
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../monitoring/dashboard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboard
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../monitoring/host-metrics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Host metrics
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../operations/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Operations
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Operations
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operations/updates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Updates
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operations/backups/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Backups
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../operations/gotchas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gotchas
+  
+
+    
+  </span>
+  
+    
+  
+  
+    <span class="md-status md-status--encrypted"></span>
+  
+
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Private details
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div id="mkdocs-encrypted-content" style="display:none">k+Usj90qPIwjhR9sxq9ltQ==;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</div>
+<div id="mkdocs-decrypted-content" style="display:none">
+    <form id="mkdocs-decrypt-form" class="md-content__inner md-typeset">
+        <h1>These details are private.</h1>
+        <p>Enter the password to see this page.</p>
+        <input class="md-input" type="password" id="mkdocs-content-password" placeholder="Password">
+        <button class="md-button md-button--primary" id="mkdocs-decrypt-button">Unlock</button>
+        <p id="mkdocs-decrypt-msg"></p>
+    </form>
+</div>
+
+<script type="text/javascript">
+var encryptcontent_id = "encryptcontent_1";
+var encryptcontent_path = "homelab-docs-site/private/private-details/";
+var decryption_failure_message = "Wrong password.";
+var encryptcontent_keystore = ["AoJaTyM4vpWtADY/VsJ7tg==;NsjY8SYZVtryZD27+JIy1f/I6/WYeU9welTfBXf5hPKy7xkggETEwdZY6p8/0/jIlFxQDoRtHPyM3BuU+vGTFD9D3AQZIZmtFOs6FigDp/dJ8E3bg9pCwn1TNxGZNAbK;TPbm7MDI0uBGYqUnLyQ3lQ=="];
+var encryptcontent_obfuscate = 0;
+
+const encryptcontent_event = new Event("encryptcontent_event");
+var encryptcontent_done = false;
+</script>
+<script type="module">
+if (!window.hasOwnProperty("init_decryptor")) {
+    import("../assets/javascripts/decrypt-contents.js");
+} else {
+    init_decryptor();
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../operations/gotchas/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Gotchas">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Gotchas
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      These are my own re-install notes. Check each step against your own setup before you run it.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.indexes", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
